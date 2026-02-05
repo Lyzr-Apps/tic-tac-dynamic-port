@@ -1,0 +1,61 @@
+{
+  "agent_name": "Tic Tac Toe AI Agent",
+  "agent_id": "6984a494257a39e26c94e84b",
+  "agent_purpose": "custom",
+  "description": "Returns the optimal move position (0-8) for the AI player (O) based on game theory strategy, including reasoning and board evaluation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "move_position": "number",
+      "reasoning": "string",
+      "board_evaluation": {
+        "winning_move": "boolean",
+        "blocking_move": "boolean",
+        "strategic_value": "string"
+      },
+      "predicted_outcome": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "move_position": 8,
+      "reasoning": "Taking the opposite corner of the player's X in position 0 (top-left) to maximize strategic value and limit the player's options for creating a fork.",
+      "board_evaluation": {
+        "winning_move": false,
+        "blocking_move": false,
+        "strategic_value": "high"
+      },
+      "predicted_outcome": "continue"
+    },
+    "metadata": {
+      "agent_name": "Tic Tac Toe AI Agent",
+      "timestamp": "2024-06-15T14:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-05T14:09:57.487148",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "move_position": 8,
+      "reasoning": "Taking the opposite corner of the player's X in position 0 (top-left) to maximize strategic value and limit the player's options for creating a fork.",
+      "board_evaluation": {
+        "winning_move": false,
+        "blocking_move": false,
+        "strategic_value": "high"
+      },
+      "predicted_outcome": "continue"
+    },
+    "metadata": {
+      "agent_name": "Tic Tac Toe AI Agent",
+      "timestamp": "2024-06-15T14:30:00Z"
+    }
+  },
+  "test_passed": true
+}
